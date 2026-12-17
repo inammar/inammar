@@ -2,7 +2,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=buda&weight=900&size=28&pause=500&color=0ADA2BD4&center=true&vCenter=true&width=435&lines=%F0%9F%9A%80+Hi%2C+I+am+Ina%2C+;QA+Automation+Engineer+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 #### 👀 *Interested:* in finding bugs 🐞🐛🐜 
-#### 🛠 *Skills and tools:* Manual Testing, Selenium Webdriver, Appium, Postman
+#### 🛠 *Skills and tools:* Manual Testing, Selenium Webdriver, Appium, Postman, SQL
 #### ⛏ *Testing Frameworks:* TestNG
 #### 🌱 *Currently learning:* Accessibility 🤖 and Security Testing
 #### Contact me on [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/nT7rfNJ2VT)
